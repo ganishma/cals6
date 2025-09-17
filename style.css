@@ -1,0 +1,33 @@
+td{
+    width: 200px;
+    height :70px;
+    margin-left: 40%
+}
+table{
+    height:300px;
+    width:60px;
+    margin-left: 40%;
+    border:solid;
+    border-radius: 15px;
+    
+
+}
+.btn{
+    height:60px;
+    width:60px;
+    border:3px;
+    font-size: 26px;
+    border-radius: 100%;
+    background-color:black;
+    color: aliceblue;
+}
+.btn:hover{
+    background-color:white;
+    color: black;
+
+}
+body{
+    background-image: url(image.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
